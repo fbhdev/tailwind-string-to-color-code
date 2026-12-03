@@ -4,6 +4,24 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Added
+
+- `withTheme(source)` adds your custom colors to the palette. `source` is either Tailwind v4 CSS
+  (every `--color-*` declaration, with `var()` resolved) or a JS config object
+  (`theme.colors` / `theme.extend.colors`). Custom values may be `oklch()` or hex; hex colors
+  convert to `oklch` and back losslessly.
+
+### Changed
+
+- Palette now tracks **Tailwind CSS v4.3.5** (was v4.3.3). The colors are unchanged.
+
+### Fixed
+
+- `tailwindColor("toString")` (and other `Object.prototype` keys) now throws `Unknown Tailwind
+  color` instead of a `TypeError`.
+
 ## [0.2.2] - 2026-10-15
 
 ### Changed
