@@ -4,6 +4,14 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.1] - 2026-12-04
+
+### Changed
+
+- Docs only: the README covers `withTheme()` in more detail (separate Tailwind v4 CSS and v3
+  config examples, `colorNames()` on a themed instance, a bundler tip) and no longer lists
+  `gray-*` as achromatic. No code changes; `dist/` is identical to 0.3.0.
+
 ## [0.3.0] - 2026-12-04
 
 ### Added
