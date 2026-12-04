@@ -4,7 +4,7 @@ All notable changes to this project are documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/);
 this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.3.0] - 2026-12-04
 
 ### Added
 
@@ -16,6 +16,7 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### Changed
 
 - Palette now tracks **Tailwind CSS v4.3.5** (was v4.3.3). The colors are unchanged.
+- Dev tooling only: `vitest` 5.0.4 → 5.1.2.
 
 ### Fixed
 
